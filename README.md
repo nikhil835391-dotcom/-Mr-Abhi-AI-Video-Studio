@@ -7,12 +7,14 @@ A free, phone-friendly, browser-based video maker. No API key, subscription, or 
 - Build vertical 9:16, square 1:1, or landscape 16:9 videos.
 - Add multiple scenes with text, background colours, and uploaded images.
 - Add your own MP3/WAV audio track.
+- Choose a simple on-screen illustrated character (Aarav, ghost, shadow, or mother).
+- Preview spoken dialogue with the Hindi/other text-to-speech voices installed on the phone/browser.
 - Preview the timeline and record the composition to a **WebM** video in the browser.
 - Download the result. WebM is the browser-native export; convert to MP4 later with a free editor if required.
 - Includes starter scene templates for horror, history, facts, motivation, and product promos.
 
 ## Important honest limits
-This project does not run a generative video model on GitHub. GitHub Pages hosts the app, not a free GPU. It creates animated, edited videos from your own images, text, and audio. AI scripts, image prompts, and shot plans can be prepared in ChatGPT; generating realistic AI video clips may require a separate service or capable GPU.
+This project does not run a generative video model on GitHub. GitHub Pages hosts the app, not a free GPU. It creates edited videos from your own images, text, and uploaded audio. Character drawings are simple canvas illustrations, not photorealistic AI actors. Browser text-to-speech is a listen-only preview and is not recorded into the exported video; upload a recorded MP3/WAV to include voice in the final export. AI scripts, image prompts, and shot plans can be prepared in ChatGPT; generating realistic AI video clips may require a separate service or capable GPU.
 
 Browser support for recording varies. Use current Chrome and allow downloads. Keep the page open while rendering. Large images and long videos may exceed phone memory. For best results use 5–15 scenes and modest image sizes.
 
